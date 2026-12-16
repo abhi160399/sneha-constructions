@@ -1,5 +1,19 @@
 import { z } from 'zod'
 
+// On a production deploy a missing or non-https value (usually localhost copied from
+// .env.local) gives way to the project's own production domain, which Vercel provides
+// without a protocol. Attaching a custom domain updates it on the next deploy.
+function resolveSiteUrl(): string | undefined {
+  const configured = process.env.NEXT_PUBLIC_SITE_URL
+  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL
+
+  if (process.env.VERCEL_ENV !== 'production' || configured?.startsWith('https://')) {
+    return configured
+  }
+
+  return productionHost ? `https://${productionHost}` : configured
+}
+
 const envSchema = z.object({
   NEXT_PUBLIC_SUPABASE_URL: z.url(),
   NEXT_PUBLIC_SUPABASE_ANON_KEY: z.string().min(1),
@@ -7,8 +21,8 @@ const envSchema = z.object({
   RESEND_API_KEY: z.string().min(1),
   LEAD_NOTIFY_EMAIL: z.email(),
   REVALIDATE_SECRET: z.string().min(16),
-  // Every sitemap, robots and canonical URL is built from this, so a live deploy
-  // on the wrong address fails the build. Local builds may use localhost.
+  // Every sitemap, robots and canonical URL is built from this, so a live deploy with
+  // no https address to fall back on fails the build. Local builds may use localhost.
   NEXT_PUBLIC_SITE_URL: z
     .url()
     .refine(
@@ -33,7 +47,7 @@ const parsed = envSchema.safeParse({
   RESEND_API_KEY: process.env.RESEND_API_KEY,
   LEAD_NOTIFY_EMAIL: process.env.LEAD_NOTIFY_EMAIL,
   REVALIDATE_SECRET: process.env.REVALIDATE_SECRET,
-  NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+  NEXT_PUBLIC_SITE_URL: resolveSiteUrl(),
   NEXT_PUBLIC_GA_MEASUREMENT_ID: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || undefined,
 })
 
