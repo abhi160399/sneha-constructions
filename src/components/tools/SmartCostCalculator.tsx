@@ -75,10 +75,10 @@ const PACKAGE_TIERS: PackageTier[] = [
   {
     id: 'premium',
     name: 'Premium Residence',
-    rate: 2250,
+    rate: 2100,
     popular: true,
     description: 'Our most popular choice for modern duplexes in Tumkur.',
-    specs: ['Everything in Standard', 'Teakwood Main Door', 'UPVC Soundproof Windows', 'Designer Bathrooms & False Ceiling'],
+    specs: ['A1 Gold Fe 550 Steel, ACC / UltraTech', 'Teak Main & Pooja Room Doors', 'Digital Vitrified 2x4 Tiles', 'Hindware & Jaquar Bathrooms'],
   },
   {
     id: 'luxury',

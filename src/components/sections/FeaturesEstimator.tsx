@@ -36,16 +36,16 @@ const pricingTiers: PricingTier[] = [
   {
     id: 'premium',
     name: 'Premium Residence',
-    rate: 2250,
+    rate: 2100,
     popular: true,
     description: 'Our most popular choice for modern duplexes and architectural family residences.',
     features: [
-      'Everything in Standard Turnkey',
-      'Teakwood Main Doors & UPVC Soundproof Windows',
-      'Italian Finish Tiles & Designer Sanitaryware',
-      'Custom False Ceiling with Ambient LED Lighting',
-      'Waterproofing & Weather-Shield Exterior Render',
-      'Dedicated In-House Site Engineer Supervision',
+      'A1 Gold Fe 550 TMT Steel & ACC / UltraTech Cement',
+      'Teak Wood Main & Pooja Room Doors',
+      'Digital Vitrified 2x4 Flooring',
+      'Hindware Sanitaryware & Jaquar Taps',
+      'V-Guard / Finolex Wiring, GM / Lisha Switches',
+      'Asian Paints Interior & Exterior Finish',
     ],
   },
   {

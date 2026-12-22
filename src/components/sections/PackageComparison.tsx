@@ -60,23 +60,27 @@ const PACKAGES: PackageData[] = [
   {
     id: 'premium',
     name: 'Premium Residence',
-    tagline: 'Architectural elegance, Burma teak accents & premium fittings.',
-    rate: 2250,
+    tagline: 'Named brands for every material, teak main door and full bathroom fittings.',
+    rate: 2100,
     popular: true,
     bestFor: 'Modern duplex villas & primary family residences in Tumkur',
     completionTime: '10 – 12 Months',
+    // From the client's ₹2,100 package brochure. Keep in step with residential-data.ts
+    // and SmartCostCalculator.tsx. Cards show only the text before the first '+' (steel,
+    // flooring) or ',' (doors, plumbing, electrical), so lead with the headline item.
     specs: {
-      steelCement: '100% Primary Tata Tiscon FE-550D Super Ductile + Ultratech 53-Grade OPC',
+      steelCement:
+        'A1 Gold Fe 550 TMT bars, ACC / UltraTech cement + M20 ready-mix concrete (₹4,300/m³), table-mould bricks, 20 mm jalli, M-sand masonry and P-sand plaster. 10 ft floor height, 3 ft parapet',
       doorsWindows:
-        '1st-Quality Burma Teakwood main door (5×3 frame), 3-track soundproof UPVC windows with mosquito mesh',
+        'Teak wood main and pooja room doors, panel skin moulded internal doors, Hercules Acacia door frames and windows, MS window grills in enamel paint, SS 302 stair and front balcony railings',
       flooring:
-        'Large format 4×2 vitrified tiles by Kajaria / Somany (₹95/sqft) + designer tile bathrooms',
+        'Digital vitrified 2×4 tiles (₹75/sq ft) + 2×4 bathroom floor and wall tiles (₹70/sq ft), anti-skid Lapotra granite stairs (₹70/sq ft), granite kitchen platform (₹150/sq ft)',
       plumbingSanitary:
-        'Astral SDR-11 CPVC, Jaquar / Kohler concealed diverters & wall-hung commodes',
+        'Ashirvad pipes, Hindware commode and washbasin, Jaquar taps, SS kitchen sink, sump submersible motor (₹10,000)',
       electrical:
-        'Polycab FR-LSH wiring, Legrand / Schneider modular switches, EV car charger conduit',
+        'V-Guard or Finolex wires, GM or Lisha switches and sockets, VIP National conduit pipes',
       paintingWaterproofing:
-        'Asian Paints Royale Luxury interior emulsion, Apex Ultima exterior weather barrier + Dr. Fixit waterproofing',
+        'Inside: Asian Paints primer, 2 coats Asian putty, 2 coats Tractor Emulsion Shyne, Royale in the living room. Outside: primer and 2 coats Ace Exterior',
     },
   },
   {

@@ -234,14 +234,14 @@ export const packageTiers: readonly PackageTier[] = [
   {
     id: 'premium',
     name: 'Premium',
-    rate: 2250,
+    rate: 2100,
     popular: true,
     includes: [
-      'Everything in Standard',
-      'Teak main door, UPVC windows',
-      'Designer tiles and sanitaryware',
-      'False ceiling with ambient lighting',
-      'Dedicated site engineer',
+      'A1 Gold Fe 550 steel, ACC / UltraTech cement',
+      'Teak main door, Hercules Acacia windows',
+      'Digital vitrified 2×4 floor tiles',
+      'Hindware sanitaryware, Jaquar taps',
+      'Asian Paints inside and out',
     ],
   },
   {

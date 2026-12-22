@@ -92,7 +92,7 @@ export const posts: readonly Post[] = [
       {
         type: 'callout',
         title: 'A worked example',
-        text: 'A 30×40 plot with a G+1 build might give roughly 2,400 sq ft of built-up area. At ₹1,875 per sq ft that is ₹45,00,000 of construction. At a premium specification of ₹2,250 it is ₹54,00,000. The plot has not changed; the finish has.',
+        text: 'A 30×40 plot with a G+1 build might give roughly 2,400 sq ft of built-up area. At ₹1,875 per sq ft that is ₹45,00,000 of construction. At a premium specification of ₹2,100 it is ₹50,40,000. The plot has not changed; the finish has.',
       },
       { type: 'h2', text: 'What the rate normally covers' },
       {
