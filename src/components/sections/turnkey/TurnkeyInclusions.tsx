@@ -29,7 +29,7 @@ export function TurnkeyInclusions() {
               >
                 <Check size={13} strokeWidth={3} />
               </span>
-              Included in ₹1,875
+              Included in ₹1,900
             </p>
 
             <ul className="mt-6 space-y-3">

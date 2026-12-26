@@ -128,7 +128,7 @@ export function HeroMultiStepEstimator() {
         plotDimensions: `${plot.label} (${effectivePlotSqft} sqft)`,
         builtUpArea,
         floors: floor.name,
-        packageTier: packageType === 'standard' ? 'Standard Turnkey (₹1,875/sft)' : 'Premium (₹2,100/sft)',
+        packageTier: packageType === 'standard' ? 'Standard Turnkey (₹1,900/sft)' : 'Premium (₹2,100/sft)',
         estimatedCost: formatINR(estimatedCost),
         source: 'Hero Multi-Step Quick Estimator',
         message: `Quick estimate submitted on Homepage Hero. WhatsApp opt-in: ${optinWhatsapp ? 'Yes' : 'No'}.`,
@@ -373,7 +373,7 @@ Please confirm engineer site visit availability and send the itemized material s
                       }`}
                     >
                       <div className="font-bold text-xs text-white">Standard Turnkey</div>
-                      <div className="text-[11px] text-[#FFCC00] font-semibold">₹1,875 / sq ft</div>
+                      <div className="text-[11px] text-[#FFCC00] font-semibold">₹1,900 / sq ft</div>
                     </button>
                     <button
                       type="button"

@@ -22,7 +22,7 @@ const pricingTiers: PricingTier[] = [
   {
     id: 'essential',
     name: 'Standard Turnkey',
-    rate: 1875,
+    rate: site.baseRateSqft,
     description:
       'High-quality foundational construction for smart budgets and long-term durability.',
     features: [

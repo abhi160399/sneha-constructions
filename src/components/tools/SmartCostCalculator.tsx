@@ -68,7 +68,7 @@ const PACKAGE_TIERS: PackageTier[] = [
   {
     id: 'standard',
     name: 'Standard Turnkey',
-    rate: 1875,
+    rate: site.baseRateSqft,
     description: 'High-strength foundation & durable quality fixtures.',
     specs: ['FE-550D TMT Steel', '53-Grade Ultratech Cement', 'Vitrified 2x2 Tiles', 'Astral / Ashirvad Plumbing'],
   },

@@ -55,7 +55,7 @@ export default function EstimatePage() {
             {/* Quick Stats */}
             <div className="mt-8 grid grid-cols-2 gap-4 border-t border-white/10 pt-8 sm:grid-cols-4">
               <div>
-                <p className="font-display text-2xl font-black text-[#FF65A8]">₹1,875</p>
+                <p className="font-display text-2xl font-black text-[#FF65A8]">₹1,900</p>
                 <p className="text-xs text-slate-400">Turnkey Base / sq ft</p>
               </div>
               <div>

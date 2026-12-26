@@ -1,3 +1,5 @@
+import { site } from '@/content/site'
+
 /**
  * ────────────────────────────────────────────────────────────────────────────
  * CLIENT SIGN-OFF REQUIRED before this page ships.
@@ -11,7 +13,7 @@
  * ────────────────────────────────────────────────────────────────────────────
  */
 
-/** Shares of the ₹1,875 rate. Must total 1. */
+/** Shares of the base turnkey rate. Must total 1. */
 export const COST_SPLIT = [
   {
     id: 'design',
@@ -51,7 +53,7 @@ export const COST_SPLIT = [
   },
 ] as const
 
-export const BASE_RATE = 1875
+export const BASE_RATE = site.baseRateSqft
 
 /** What the rate covers — drawn from the published material specification. */
 export const included = [

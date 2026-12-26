@@ -42,7 +42,7 @@ const PACKAGES: PackageData[] = [
     id: 'standard',
     name: 'Standard Turnkey',
     tagline: 'High-strength structural core & durable quality fixtures.',
-    rate: 1875,
+    rate: site.baseRateSqft,
     bestFor: 'Rental units, budget residences & compact independent homes',
     completionTime: '8 – 10 Months',
     specs: {

@@ -13,7 +13,7 @@ import { Button, Chip, Rule } from '@/components/ui'
 import { formatSqft } from '@/lib/utils/format'
 
 const AREAS = [1200, 2400, 3600, 4800]
-const RATE = 1875
+const RATE = 1900
 
 function Readout() {
   const reduced = useReducedMotion()

@@ -12,7 +12,7 @@ export const site = {
   positioning:
     'A construction company based in Tumkur, delivering premium-quality residential and commercial projects at affordable prices.',
   /** The advertised turnkey rate the whole business runs on — §8.2, §8.6. */
-  baseRateSqft: 1875,
+  baseRateSqft: 1900,
 } as const
 
 export const contact = {

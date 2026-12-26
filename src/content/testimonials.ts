@@ -37,7 +37,7 @@ export const testimonials: readonly Testimonial[] = [
     location: 'Gubbi Extension',
     rating: 5,
     quote:
-      'The 3D views and the vastu layout from their in-house architects made every decision easy. The steel, cement and woodwork are top quality, and the ₹1,875/sq ft rate we agreed had no surprises. We love every corner of our new home.',
+      'The 3D views and the vastu layout from their in-house architects made every decision easy. The steel, cement and woodwork are top quality, and the per-sq-ft rate we agreed had no surprises. We love every corner of our new home.',
   },
   {
     id: 'vikramaditya-hegde',

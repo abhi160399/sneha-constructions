@@ -65,7 +65,7 @@ export const posts: readonly Post[] = [
     slug: 'cost-to-build-a-house-in-tumkur',
     title: 'What it really costs to build a house in Tumkur',
     standfirst:
-      'A 2,400 sq ft house at ₹1,875 per sq ft is ₹45 lakh of construction — and that is not the whole number. Here is the rest of it.',
+      'A 2,400 sq ft house at ₹1,900 per sq ft is ₹45.6 lakh of construction — and that is not the whole number. Here is the rest of it.',
     category: 'cost',
     published: '2026-08-18',
     author: 'Sneha Construction',
@@ -92,7 +92,7 @@ export const posts: readonly Post[] = [
       {
         type: 'callout',
         title: 'A worked example',
-        text: 'A 30×40 plot with a G+1 build might give roughly 2,400 sq ft of built-up area. At ₹1,875 per sq ft that is ₹45,00,000 of construction. At a premium specification of ₹2,100 it is ₹50,40,000. The plot has not changed; the finish has.',
+        text: 'A 30×40 plot with a G+1 build might give roughly 2,400 sq ft of built-up area. At ₹1,900 per sq ft that is ₹45,60,000 of construction. At a premium specification of ₹2,100 it is ₹50,40,000. The plot has not changed; the finish has.',
       },
       { type: 'h2', text: 'What the rate normally covers' },
       {

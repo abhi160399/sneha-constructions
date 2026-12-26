@@ -11,7 +11,7 @@ import { BASE_RATE, COST_SPLIT } from './turnkey-data'
 
 /**
  * The rate is the hero object. A turnkey buyer's only real question is what
- * ₹1,875 actually buys, so the number unpacks into its stages instead of
+ * ₹1,900 actually buys, so the number unpacks into its stages instead of
  * sitting next to a photograph of somebody else's house.
  *
  * Composition is deliberately centred and horizontal — residential leads with a

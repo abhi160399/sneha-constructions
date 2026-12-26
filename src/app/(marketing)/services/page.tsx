@@ -21,7 +21,7 @@ import { contact, getAllServices, site } from '@/content'
 export const metadata: Metadata = {
   title: 'Construction Services in Tumkur | Residential, Commercial & Turnkey',
   description:
-    'Explore civil construction services by Sneha Construction in Tumkur: Luxury residential duplexes & villas, commercial complexes, and turnkey builds starting at ₹1,875/sq ft.',
+    'Explore civil construction services by Sneha Construction in Tumkur: Luxury residential duplexes & villas, commercial complexes, and turnkey builds starting at ₹1,900/sq ft.',
   alternates: {
     canonical: '/services',
   },
@@ -73,14 +73,14 @@ export default function ServicesOverviewPage() {
 
             <p className="mt-6 text-[0.9375rem] leading-relaxed text-slate-600 sm:text-lg">
               Whether you are constructing a dream family duplex, a modern villa, a multi-storey
-              commercial hub, or need turnkey delivery at ₹1,875/sq ft, we provide end-to-end
+              commercial hub, or need turnkey delivery at ₹1,900/sq ft, we provide end-to-end
               architectural planning, municipal approvals, and structural execution.
             </p>
 
             {/* 4 Trust Metrics */}
             <div className="mt-10 grid grid-cols-2 gap-4 border-t border-slate-200 pt-8 sm:grid-cols-4">
               <div>
-                <p className="font-display text-3xl font-extrabold text-[#CE1C73]">₹1,875</p>
+                <p className="font-display text-3xl font-extrabold text-[#CE1C73]">₹1,900</p>
                 <p className="mt-1 text-xs font-medium text-slate-500">
                   Starting Turnkey Rate / sq ft
                 </p>

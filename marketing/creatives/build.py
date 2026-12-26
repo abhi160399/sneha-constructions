@@ -72,12 +72,12 @@ def slip_row(label: str, value: str, strong: bool = False) -> str:
 
 # 1. Estimate-book page: the cost carousel cover
 rate_slip = page(1440, f"""
-<h1 class="abs" style="left:64px;top:64px;width:760px">₹45 lakh is not the full cost.</h1>
+<h1 class="abs" style="left:64px;top:64px;width:760px">₹45.6 lakh is not the full cost.</h1>
 <div class="abs" style="left:64px;right:64px;top:452px;background:#fff;border:2px solid {RULE}">
   <div class="abs" style="left:100px;top:0;bottom:0;width:3px;background:{MAGENTA};opacity:.55"></div>
   {slip_row('Built-up area', '2,400 sq ft')}
-  {slip_row('Rate per sq ft', '₹1,875')}
-  {slip_row('Construction', '₹45,00,000', True)}
+  {slip_row('Rate per sq ft', '₹1,900')}
+  {slip_row('Construction', '₹45,60,000', True)}
   <div style="padding:30px 44px 34px 132px;font-size:36px;line-height:1.5;color:{SLATE}">
     <b style="color:{NAVY};font-weight:600">Ask about these separately:</b><br>
     compound wall, borewell, power meter deposit, plan sanction fees, modular kitchen</div>

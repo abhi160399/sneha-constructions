@@ -12,7 +12,7 @@ interface FaqItem {
 
 const faqs: FaqItem[] = [
   {
-    question: 'What is included in your ₹1,875/sq ft turnkey construction package?',
+    question: 'What is included in your ₹1,900/sq ft turnkey construction package?',
     answer:
       'Our turnkey rate is fully comprehensive: complete architectural 2D & 3D vastu layouts, soil testing, foundation, RCC structural framework with Tata Tiscon steel, Ultratech cement, brickwork, plastering, premium electrical wiring, CPVC plumbing, vitrified tile flooring, internal & exterior painting, and full sanitary fixture installations.',
   },

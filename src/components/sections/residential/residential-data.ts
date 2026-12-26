@@ -1,5 +1,7 @@
 import type { StaticImageData } from 'next/image'
 
+import { site } from '@/content/site'
+
 import heroBg from '@/assets/hero/hero-bg.jpg'
 import heroIndianDuplex from '@/assets/hero/hero-indian-duplex.jpg'
 import detailTimber from '@/assets/hero/detail-timber.jpg'
@@ -103,7 +105,7 @@ export const typologyFilters = [
 /** §8.3-style proof, four figures and nothing else. */
 export const proofFigures = [
   { value: '250+', label: 'Homes handed over' },
-  { value: '₹1,875', label: 'Starting rate / sq ft' },
+  { value: '₹1,900', label: 'Starting rate / sq ft' },
   { value: '6–9', label: 'Months to handover' },
   // Matches the home page's trust figures (content/site.ts) — CONFIRM with client.
   { value: '5 yr', label: 'Structural warranty' },
@@ -223,7 +225,7 @@ export const packageTiers: readonly PackageTier[] = [
   {
     id: 'essential',
     name: 'Standard',
-    rate: 1875,
+    rate: site.baseRateSqft,
     includes: [
       'Fe550D TMT steel, 53-grade cement',
       'Vastu 2D plan and 3D elevation',

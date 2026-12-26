@@ -32,7 +32,7 @@ Every design decision below is answerable to that person. If a section does not 
 - **Legal / display name:** Sneha Construction & Developers
 - **Tagline:** *Building Trust, Brick by Brick.*
 - **Secondary headline in use:** *Building Trust, One Brick at a Time.*
-- **Hero offer:** Build Your Dream Home at Just **₹1875/sq ft**
+- **Hero offer:** Build Your Dream Home — construction packages starting from **₹1,900/sq ft** (client update, Dec 2026; was ₹1875)
 - **Positioning line:** "We are a leading construction company based in Tumkur, delivering premium-quality residential and commercial projects at affordable prices."
 - **Logo asset:** `https://snehaconstruction.com/wp-content/uploads/2021/12/logo-removebg-preview.png` (transparent PNG, low-res)
   - ⚠️ **Open item:** the raw logo pixels could not be sampled programmatically. Before finalising tokens, open the PNG, eyedrop the two or three dominant hexes, and reconcile them with §5.1. If the logo is a different hue family than the palette below, the palette bends to the logo, not the other way round. Also request a vector (SVG/AI/PDF) from the client — the current PNG is a background-removed raster and will look soft on retina.
@@ -146,7 +146,7 @@ The client's instruction is explicit: **must not read as a copy of Renovex.** Th
 | Lemon yellow `#FFD200` on pure black | **Red oxide `#A63A22` on blueprint navy `#101826`** | Yellow-on-black is the single most recognisable thing about the reference and also the most generic "construction site" cliché. Red oxide is the colour of traditional Karnataka flooring and of laterite brick — locally true, and it reads warmer and more residential. |
 | Geometric grotesque throughout | **Bricolage Grotesque (display) + Instrument Sans (body)** | Bricolage has real width and optical-size axes; used at heavy widths for headlines it feels structural and built rather than corporate. |
 | `01. 02. 03.` numerals on a services grid | Numerals only on the **build process timeline**, where the content genuinely is a sequence | Numbering non-sequential content is decoration. Our four services are not steps. |
-| Three-tier "Pricing Plans" cards ($1999 / $2999 / $4999) | **Interactive build cost estimator** anchored on the real ₹1875/sq ft rate | The client's construction pricing is per-square-foot and site-dependent; fake tiers would be dishonest and would not survive a client review. The calculator is also our one bold element (§6). |
+| Three-tier "Pricing Plans" cards ($1999 / $2999 / $4999) | **Interactive build cost estimator** anchored on the real ₹1,900/sq ft rate | The client's construction pricing is per-square-foot and site-dependent; fake tiers would be dishonest and would not survive a client review. The calculator is also our one bold element (§6). |
 | Rotating circular text badges, floating accent dots everywhere | **Blueprint linework**: hairline grid rules, dimension-line brackets, and section corner ticks drawn in 1px | Draws from the client's own drawings rather than the theme's decoration vocabulary. |
 | Arrow glyph inside a square chip on every button | Plain buttons; arrow reserved for the **one** primary CTA per viewport | The square-arrow-chip is the reference's most copyable tell. |
 | ALL-CAPS tracked eyebrow above every heading | Sentence-case eyebrows, and only where they add information (e.g. a location, a year, a count) | |
@@ -369,7 +369,7 @@ Left-aligned stack, `max-w-[22ch]` on the headline:
 No rotating badge. No play button (the client has no story video; do not build UI for content that does not exist).
 
 **Overlapping cards** breaking the hero's lower edge — three, on a 12-col grid (5/3/4):
-1. **Rate card (light, plaster-100):** "From ₹1875 / sq ft" as `numeral`, sub-line "All-inclusive turnkey rate — see what's included", link to `/estimate`. This is the offer the whole business runs on; it gets the most prominent card.
+1. **Rate card (light, plaster-100):** "From ₹1,900 / sq ft" as `numeral`, sub-line "All-inclusive turnkey rate — see what's included", link to `/estimate`. This is the offer the whole business runs on; it gets the most prominent card.
 2. **Image card:** a tight crop of finished brickwork or a stair detail, no text.
 3. **Proof card (ink-900):** three stacked figures with hairline separators — years in business, projects delivered, towns served. **Get real numbers from the client before building this.** Do not ship invented counts; if the client cannot supply them, replace this card with the four-pillar list instead.
 
@@ -393,7 +393,7 @@ The page's centrepiece. Plaster-50, blueprint dimension brackets framing the out
 Inputs: built-up area (slider 600–6000 sq ft + number input), floors (G / G+1 / G+2 / G+3), package (Essential / Premium / Luxury), location (the five towns).
 Output: a total range in ₹, the effective per-sq-ft rate, and a stage-wise breakdown (foundation, structure, masonry, electrical & plumbing, finishing, external works) as horizontal bars.
 
-Rate configuration lives in Supabase (`estimator_rates`), never hardcoded — the client must be able to revise rates without a deploy. Anchor the Essential package at the advertised ₹1875/sq ft.
+Rate configuration lives in Supabase (`estimator_rates`), never hardcoded — the client must be able to revise rates without a deploy. Anchor the Essential package at the advertised ₹1,900/sq ft.
 
 Below the result: "Get this estimate on WhatsApp" and "Book a free site visit", both of which capture the lead with the estimate payload attached. **Always show a range, never a single figure, and carry a plain-language note that the final quote depends on soil, site access and design.** Overpromising here creates a dispute at handover — flag this framing to the client explicitly.
 
@@ -419,7 +419,7 @@ Full-bleed photo, ink scrim. Left-aligned: *"Planning to build this year? Let's 
 
 ### 8.13 Footer
 Ink-950, flat colour (no background photograph — that is a reference tell and it costs a needless image request).
-Four columns: logo + positioning line + the ₹1875/sq ft line · Quick links · Materials & Quality links · Contact block with address, phone, email, hours.
+Four columns: logo + positioning line + the ₹1,900/sq ft line · Quick links · Materials & Quality links · Contact block with address, phone, email, hours.
 Then a hairline, then the bottom bar: copyright left, privacy/terms right.
 Social icons only if real URLs are supplied. Newsletter signup is **cut** — a local construction firm has no newsletter and an unused form is a trust leak.
 
@@ -590,7 +590,7 @@ create table site_settings (
 create table estimator_rates (
   id uuid primary key default gen_random_uuid(),
   package text not null check (package in ('essential','premium','luxury')),
-  base_rate_sqft numeric not null,          -- essential seeds at 1875
+  base_rate_sqft numeric not null,          -- essential seeds at 1900
   location text,                            -- null = default for all towns
   location_multiplier numeric default 1.0,
   floor_multiplier jsonb not null,          -- {"G":1.0,"G+1":1.03,...}
@@ -730,7 +730,7 @@ Validate all of these through a zod schema in `lib/env.ts` that runs at module l
 ## 14. Build phases
 
 **Phase 0 — Client inputs (blocking; chase these first)**
-Vector logo · real project photography · actual years-in-business and project count · genuine testimonials · real social URLs · confirmation of the ₹1875 rate structure and package tiers · Kannada strings proofread · Google Maps embed coordinates for the office.
+Vector logo · real project photography · actual years-in-business and project count · genuine testimonials · real social URLs · confirmation of the ₹1,900 rate structure and package tiers · Kannada strings proofread · Google Maps embed coordinates for the office.
 Until these land, build with clearly marked placeholders and never invent a statistic.
 
 **Phase 1 — Foundation**

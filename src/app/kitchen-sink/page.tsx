@@ -87,7 +87,7 @@ export default function KitchenSinkPage() {
               </div>
               <div>
                 <p className="text-meta text-slate-400">numeral · Bricolage 700 · tabular-nums</p>
-                <p className="mt-2 text-numeral">{formatINR(1875000)}</p>
+                <p className="mt-2 text-numeral">{formatINR(1900000)}</p>
                 <p className="mt-2 text-numeral">{formatSqft(2400)}</p>
               </div>
             </div>
@@ -264,7 +264,7 @@ export default function KitchenSinkPage() {
           <div className="mt-16">
             <SectionHeading tone="dark">Type scale</SectionHeading>
             <p className="text-display-1 text-white">Built near you</p>
-            <p className="mt-6 text-numeral text-oxide-300">{formatINR(1875)}</p>
+            <p className="mt-6 text-numeral text-oxide-300">{formatINR(1900)}</p>
             <p className="mt-2 text-body text-slate-400">per sq ft, Essential package</p>
           </div>
 

@@ -116,7 +116,7 @@ export const servicesData: Record<'residential' | 'commercial' | 'turnkey', Serv
     ],
     heroLead:
       'From custom duplexes and contemporary family bungalows to sprawling luxury villas, we engineer residences in Tumkur district that unite earthquake-resistant structural integrity with breathtaking architectural aesthetics.',
-    rateHighlight: 'Starting from ₹1,875/sq ft',
+    rateHighlight: 'Starting from ₹1,900/sq ft',
     timelineHighlight: '6 – 9 Months Delivery',
     experienceHighlight: '250+ Homes Handed Over',
     complianceHighlight: '100% Vastu Compliant',
@@ -540,9 +540,9 @@ export const servicesData: Record<'residential' | 'commercial' | 'turnkey', Serv
     name: 'Turnkey Construction Solutions',
     shortName: 'Turnkey',
     tagline: 'You dream it — we plan, build, and deliver it flawlessly.',
-    metaTitle: 'Turnkey House Construction in Tumkur @ ₹1,875/sq ft',
+    metaTitle: 'Turnkey House Construction in Tumkur @ ₹1,900/sq ft',
     metaDescription:
-      'Complete turnkey house construction in Tumkur at just ₹1,875/sq ft. 100% transparent pricing, zero cost escalation, 3D design, materials, and handover.',
+      'Complete turnkey house construction in Tumkur at just ₹1,900/sq ft. 100% transparent pricing, zero cost escalation, 3D design, materials, and handover.',
     heroImage: service3Turnkey,
     heroBuildingImage: turnkeyHeroResidence,
     teamImage: engineersPlanningSite,
@@ -558,20 +558,20 @@ export const servicesData: Record<'residential' | 'commercial' | 'turnkey', Serv
       year: 'Handed over 2025',
     },
     trustBadges: [
-      { title: 'Locked ₹1,875/sq.ft', subtitle: 'Zero cost escalation guarantee' },
+      { title: 'Locked ₹1,900/sq.ft', subtitle: 'Zero cost escalation guarantee' },
       { title: 'Daily WhatsApp Progress', subtitle: 'CCTV & milestone updates for owners' },
       { title: 'Single Point of Contact', subtitle: 'Soil testing to Griha Pravesha keys' },
     ],
     heroLead:
-      'Our signature turnkey package: one transparent contract covering soil testing, 3D Vastu architecture, certified branded materials, on-site civil engineers, and key handover at just ₹1,875 per square foot with locked pricing.',
-    rateHighlight: 'Locked ₹1,875 / sq ft Base Rate',
+      'Our signature turnkey package: one transparent contract covering soil testing, 3D Vastu architecture, certified branded materials, on-site civil engineers, and key handover at just ₹1,900 per square foot with locked pricing.',
+    rateHighlight: 'Locked ₹1,900 / sq ft Base Rate',
     timelineHighlight: 'Milestone-Linked Handover',
     experienceHighlight: '100% In-House Supervision',
     complianceHighlight: 'Zero Price Escalation Guarantee',
     overview: [
       'Managing independent mason contractors, purchasing steel and cement yourself, and arguing over hidden expenses can make building a house an exhausting nightmare. Turnkey construction changes everything.',
       'With Sneha Construction’s Turnkey Service, you sign ONE clear agreement with ONE responsible company. From raw plot boundary marking to the moment you turn the brass key in the front door, we manage every craftsman, every delivery truck, and every inspection.',
-      'Our base turnkey package starts at an advertised ₹1,875 per square foot — the most competitive, uncompromising rate in Tumkur. Everything is clearly listed in a transparent Bill of Quantities so you know exactly what is included from day one.',
+      'Our base turnkey package starts at an advertised ₹1,900 per square foot — the most competitive, uncompromising rate in Tumkur. Everything is clearly listed in a transparent Bill of Quantities so you know exactly what is included from day one.',
     ],
     subServices: [
       {
@@ -645,7 +645,7 @@ export const servicesData: Record<'residential' | 'commercial' | 'turnkey', Serv
       {
         component: 'Base Construction Rate',
         brand: 'Turnkey Contract Guarantee',
-        specification: '₹1,875 per square foot built-up area (Zero cost creep guarantee)',
+        specification: '₹1,900 per square foot built-up area (Zero cost creep guarantee)',
       },
       {
         component: 'Cement',
@@ -692,7 +692,7 @@ export const servicesData: Record<'residential' | 'commercial' | 'turnkey', Serv
       {
         title: 'Agreement & Transparent BOQ Signing',
         description:
-          'We sign a formal legal contract specifying the ₹1,875/sq ft rate, locked brand specifications, and clear stage-wise payment milestones.',
+          'We sign a formal legal contract specifying the ₹1,900/sq ft rate, locked brand specifications, and clear stage-wise payment milestones.',
       },
       {
         title: 'Architectural 2D Space Plans & 3D Visuals',
@@ -740,9 +740,9 @@ export const servicesData: Record<'residential' | 'commercial' | 'turnkey', Serv
     ],
     faqs: [
       {
-        question: 'What does "Turnkey" mean, and what is included in the ₹1,875/sq ft rate?',
+        question: 'What does "Turnkey" mean, and what is included in the ₹1,900/sq ft rate?',
         answer:
-          'Turnkey means complete end-to-end delivery where we hand over the keys to a finished, move-in-ready home. The ₹1,875/sq ft rate covers: complete architectural 2D & 3D plans, soil testing, foundation, structural RCC columns with Tata Tiscon steel, UltraTech cement, brickwork, plastering, premium electrical wiring, CPVC plumbing, vitrified tile flooring, painting, and sanitary fixture fittings.',
+          'Turnkey means complete end-to-end delivery where we hand over the keys to a finished, move-in-ready home. The ₹1,900/sq ft rate covers: complete architectural 2D & 3D plans, soil testing, foundation, structural RCC columns with Tata Tiscon steel, UltraTech cement, brickwork, plastering, premium electrical wiring, CPVC plumbing, vitrified tile flooring, painting, and sanitary fixture fittings.',
       },
       {
         question: 'Are there any hidden costs or surprise price increases during the build?',
