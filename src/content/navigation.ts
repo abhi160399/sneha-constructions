@@ -41,9 +41,10 @@ export const legalLinks: readonly NavChild[] = [
   { href: '/terms', label: 'Terms & Conditions' },
 ]
 
-// Routes whose first section is a full-bleed photograph the header floats over
-// (§8.1, §8.2). Everywhere else the header is opaque from the first pixel and
-// the layout reserves its height.
-// The home hero opens on a deep-blue sky, so the header floats over it with
-// white type until the visitor scrolls.
-export const heroRoutes: ReadonlySet<string> = new Set(['/'])
+// Routes whose first section is a full-bleed hero the header floats over
+// transparently (§8.1, §8.2), and the tone of that hero's top edge. Everywhere
+// else the header is a frosted bar from the first pixel.
+//   'dark'  — a dark photograph: white header type until the visitor scrolls.
+//   'light' — a pale sky: navy header type on a transparent bar.
+// The home hero opens on a pale morning haze, so it is 'light'.
+export const heroRoutes: ReadonlyMap<string, 'light' | 'dark'> = new Map([['/', 'light']])

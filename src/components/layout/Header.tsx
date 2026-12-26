@@ -34,9 +34,11 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  // White text is only used at the top of routes whose first section is a
-  // full-bleed dark photograph the header floats over — heroRoutes, §8.1.
-  const isDarkHero = heroRoutes.has(pathname) && !scrolled
+  // At the top of a hero route the header is transparent; white text only when
+  // that hero opens on a dark photograph — heroRoutes, §8.1.
+  const heroTone = scrolled ? undefined : heroRoutes.get(pathname)
+  const isOverHero = heroTone !== undefined
+  const isDarkHero = heroTone === 'dark'
 
   return (
     <>
@@ -46,7 +48,7 @@ export function Header() {
           'fixed inset-x-0 top-0 z-40 transition-all duration-300 ease-out',
           scrolled
             ? 'border-b border-slate-200/60 bg-white/70 py-1 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] backdrop-blur-md'
-            : isDarkHero
+            : isOverHero
               ? 'border-b border-transparent bg-transparent py-1.5'
               : 'border-b border-slate-200/60 bg-white/70 py-1.5 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] backdrop-blur-md',
         )}
